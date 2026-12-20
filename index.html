@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Ship, Many Hands</title>
+<link rel="preload" href="fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="landing">
+<button id="langBtn" class="btn small lang-fab"></button>
+<main class="landing-box">
+  <div id="heroShip" class="hero-ship"></div>
+  <h1 data-i18n="title"></h1>
+  <p data-i18n="landingTagline"></p>
+  <a class="btn big" href="host.html" data-i18n="hostGame"></a>
+  <a class="btn big alt" href="play.html" data-i18n="joinGame"></a>
+</main>
+<script src="config.js"></script>
+<script src="i18n.js"></script>
+<script src="ui.js"></script>
+<script>
+  (function () {
+    var I = window.OneShip.I18n;
+    function label() { I.apply(); document.getElementById('langBtn').textContent = I.t('langBtn'); }
+    document.getElementById('langBtn').addEventListener('click', function () { I.toggle(); });
+    document.getElementById('heroShip').innerHTML = window.OneShip.Ui.icon('ship');
+    I.onChange(label);
+    label();
+  })();
+</script>
+</body>
+</html>
