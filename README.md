@@ -36,3 +36,6 @@ tap the title on the host screen five times (or open `host.html?theme=rocket`). 
 - New sounds for the boss (roar, hit, death fanfare) and events (power down/up, meow, swap, HQ ping, guess tick), all synthesized.
 - The Lookout now sits on the yard-arm with a spyglass when someone holds the Radar; the cannon has a flared muzzle with a dark bore so it no longer reads as a mast.
 - Spanish pass on narrow phones (340 px): result title now fits.
+
+## Folder layout
+All scripts live in `js/`. The three pages (`index.html`, `host.html`, `play.html`), `style.css` and `fonts/` stay at the repo root. The `test-*.js` files also stay at the root and load `./js/...`.
